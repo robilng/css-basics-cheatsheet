@@ -1,0 +1,129 @@
+/* General page and wrapper */
+body {
+    color: rgb(68, 0, 255);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ID selector combined with an element selector */
+div#wrapper {
+    color: #26374a;
+    background-color: white;
+    max-width: 1050px;
+    margin: 24px auto;
+    padding: 20px 28px;
+    box-sizing: border-box;
+}
+
+/* Header and descendant selector */
+header p {
+    color: orange;
+    font-weight: bold;
+}
+#background {
+    display: block;
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+nav {
+    margin: 16px 0;
+    padding: 10px;
+    background-color: #e9f0f5;
+}
+nav a { margin-right: 12px; }
+
+/* Group selector */
+h1, h2 {
+    text-align: center;
+    background-color: #edf509;
+}
+h1 { color: red; }
+h2 { color: rgb(42, 165, 128); }
+
+/* Reusable class selector: works on p and h3 */
+.colortheme { color: red; }
+
+/* ID selector: link section */
+#links {
+    color: #007b83;
+    border-left: 4px solid #007b83;
+    padding-left: 15px;
+}
+
+/* Default links in the links section */
+#links a:not(.external-link) { color: #145aa5; }
+#links a:not(.external-link):hover { color: #bd4b00; }
+
+/* Styled external link: link states */
+#links a.external-link:link,
+#links a.external-link:visited {
+    display: inline-block;
+    padding: 12px 20px;
+    background-color: #174b75;
+    color: white;
+    text-decoration: none;
+    border: 2px solid #174b75;
+    border-radius: 7px;
+    font-weight: bold;
+}
+#links a.external-link:hover {
+    background-color: #286e9f;
+    border-color: #286e9f;
+    color: white;
+}
+#links a.external-link:active {
+    background-color: #0d304d;
+    color: white;
+}
+#links a.external-link:focus-visible {
+    outline: 3px solid orange;
+    outline-offset: 3px;
+}
+
+/* Box model: spacing and borders */
+section {
+    margin-bottom: 22px;
+    padding: 14px 18px;
+    border: 1px solid #c9d3dc;
+}
+.hint {
+    padding: 10px;
+    background-color: #eaf4f8;
+    border-left: 3px solid #39799d;
+}
+figure { margin: 12px 0; }
+figure img { display: block; max-width: 100%; height: auto; }
+pre { overflow-x: auto; }
+
+/* Tables */
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #8d9aa5; padding: 8px; text-align: left; }
+
+/* Forms */
+fieldset { margin: 14px 0; }
+fieldset > label { display: block; margin-top: 9px; }
+input, textarea, select { max-width: 100%; }
+
+/* Footer and address */
+footer {
+    border-top: 1px solid blue;
+    margin-top: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+}
+address {
+    text-align: center;
+    font-size: 80%;
+    font-style: italic;
+    font-family: 'Gill Sans', Arial, sans-serif;
+    letter-spacing: 2px;
+}
+
+/* Narrow screens */
+@media (max-width: 600px) {
+    div#wrapper { margin: 0; padding: 12px; }
+    #background { height: 150px; }
+    nav a { display: inline-block; margin: 4px 8px 4px 0; }
+}
